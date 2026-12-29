@@ -68,9 +68,12 @@ assets/js/art.js        ground, blocks, coins, boards, creatures and props
 assets/js/hero.js       the hero and his poses
 assets/js/draw.js       drawing tools and the picture cache
 assets/js/sound.js      sounds, all made in code
-assets/img/             pictures of the games (WebP) and pixel-art sprites
+assets/img/shots/       pictures of the games shown on the site (WebP)
+assets/img/sprites/     characters and creatures that stand in the level
+assets/img/og-image.png preview image used when the link is shared (1200×627)
 assets/fonts/           Baloo 2, with its licence
 docs/screenshots/       screenshots for this README
+scripts/check-assets.js checks that no picture is missing and every game is complete
 ```
 
 ## Updating a game
@@ -78,7 +81,7 @@ docs/screenshots/       screenshots for this README
 Almost every change happens in `assets/js/data.js`:
 
 - **After an update**: change the game's `news` line, one or two short sentences for players. Check that `text`, `facts` and `status` are still true.
-- **Pictures**: save them in `assets/img/` as WebP, 16:9, 1280px wide. List them in `shots` with a short caption. `board` picks the ones shown on the big board in the level.
+- **Pictures**: save them in `assets/img/shots/` as WebP, 16:9, 1280px wide. List them in `shots` with a short caption. `board` picks the ones shown on the big board in the level.
 - **Status**: `released`, `soon` or `dev`.
 - **A new game**: it also needs a zone, with a background in `scenes.js` and its board, block and creatures in `level.js`.
 

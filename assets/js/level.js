@@ -17,7 +17,7 @@ const IM = Object.fromEntries(
     "bruno.webp",
     "rodrigo.webp",
     "rafael.webp",
-  ].map(f => [f.split(".")[0], loadImg("assets/img/" + f)]),
+  ].map(f => [f.split(".")[0], loadImg("assets/img/sprites/" + f)]),
 );
 
 const Z = [0, 1500, 3500, 5500, 8300],
