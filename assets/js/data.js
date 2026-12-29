@@ -91,7 +91,7 @@ const GAMES = [
     ],
     made: "Unreal Engine 5, Blender",
     cover: "assets/img/shots/td-spin.webp",
-    news: "28 December 2026: rest lamps work. They heal Caio, save the game and bring him back when he falls. Some beaten creatures drop a piece of daylight that heals a little.",
+    news: "29 December 2026: the Snuffer and the Thrower have their real look in the game. One drains your lamps, the other swells up before it throws.",
     shots: [
       ["assets/img/shots/td-spin.webp", "In the game: the sword gem turns three slashes into one spin"],
       ["assets/img/shots/td-arrows.webp", "In the game: the bow gem sends an arrow at each creature"],
@@ -102,10 +102,9 @@ const GAMES = [
       ["assets/img/shots/td-shot.webp", "In the game: an arrow across the room"],
       ["assets/img/shots/td-lamps.webp", "In the game: the test room, with three lamps lit and one creature waiting"],
       ["assets/img/shots/td-menu.webp", "In the game: the menu where gems change how weapons work"],
-      [
-        "assets/img/shots/td-creatures.webp",
-        "The game's creatures, from left: Snuffer, Thrower and Walker. Only the Walker's drawing is in the game so far",
-      ],
+      ["assets/img/shots/td-creatures.webp", "In the game: a Snuffer, left, and a Thrower, right, close in on Caio"],
+      ["assets/img/shots/td-snuffer.webp", "In the game: a Snuffer stands up to drain a lamp, and the light gets weaker"],
+      ["assets/img/shots/td-thrower.webp", "In the game: a Thrower swells and glows red, so get ready to dodge"],
       ["assets/img/shots/td-candeia.webp", "Concept picture: Candeia, a village that makes lamps"],
       ["assets/img/shots/td-maren.webp", "Concept picture: Caio and Maren"],
       ["assets/img/shots/td-lift.webp", "Concept picture: down into the mine"],
