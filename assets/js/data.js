@@ -56,7 +56,7 @@ const GAMES = [
     ],
     made: "JavaScript, WebGL shaders, Blender",
     cover: "assets/img/shots/dg-app.webp",
-    news: "29 December 2026: every counter has a new 3D emblem, modelled in Blender. The commander damage sword takes the colour of the player who dealt it.",
+    news: "29 December 2026: new 3D animations made in Blender. Poison splashes up in a crown, a sword drops in for commander damage, and a golden-edged d20 tumbles in when you roll.",
     shots: [
       ["assets/img/shots/dg-table.webp", "Four players, each with their own world. The top half faces the players across the table"],
       ["assets/img/shots/dg-effects.webp", "Every counter has its own animation"],
