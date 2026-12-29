@@ -15,7 +15,7 @@ Run to the right and each project has its own world. Jump into a glowing block t
 | Game | What it is | Status |
 | --- | --- | --- |
 | **[Brawl Arena](https://brawl-arena.pages.dev)** | Arena brawler for the phone, against bots or with friends | Released |
-| **Drakegaze** | Life counter app for Commander card games | Getting ready for release |
+| **Drakegaze** | MTG Commander life counter | Getting ready for release |
 | **Ten Years to Dawn** (working title) | 2D-HD action RPG for Windows, made in Unreal Engine | In development |
 
 This repo is only the portfolio. Drakegaze's code is in [drakegaze-source](https://github.com/DiogoS7/drakegaze-source); the other two games are in private repos.

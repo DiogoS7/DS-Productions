@@ -46,7 +46,7 @@ const GAMES = [
     zone: 2,
     name: "Drakegaze",
     status: "soon",
-    kind: "Life counter app for Commander card games",
+    kind: "MTG Commander life counter",
     text: "Put one phone in the middle of the table and it keeps score for two to six players. Each side of the screen faces the people sitting there. Every counter has its own animation and sound, and every player gets an illustrated world. An unofficial fan-made app.",
     facts: [
       "Life, poison, commander damage and many more counters",
