@@ -56,13 +56,13 @@ const GAMES = [
     ],
     made: "JavaScript, WebGL shaders, Blender",
     cover: "assets/img/shots/dg-app.webp",
-    news: "28 December 2026: a new dragon's eye, made in Blender, that really blinks. Nine counters also have new animations.",
+    news: "29 December 2026: every counter has a new 3D emblem, modelled in Blender. The commander damage sword takes the colour of the player who dealt it.",
     shots: [
       ["assets/img/shots/dg-table.webp", "Four players, each with their own world. The top half faces the players across the table"],
       ["assets/img/shots/dg-effects.webp", "Every counter has its own animation"],
       ["assets/img/shots/dg-attack.webp", "Attack in two taps"],
       ["assets/img/shots/dg-roll.webp", "Roll to see who goes first"],
-      ["assets/img/shots/dg-counters.webp", "All the counters in one place"],
+      ["assets/img/shots/dg-counters.webp", "All the counters in one place, each with its own 3D emblem"],
       ["assets/img/shots/dg-eye.webp", "The dragon's eye, the app's logo, modelled in Blender"],
     ],
     board: [
