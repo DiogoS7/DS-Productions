@@ -102,4 +102,4 @@ GitHub Pages serves the `main` branch at https://diogos7.github.io/DS-Production
 
 ## License
 
-The code is under the [MIT licence](LICENSE). The games' names, characters, pictures and logos are © Diogo Santos, all rights reserved. The Baloo 2 font is under the [SIL Open Font License](assets/fonts/OFL.txt).
+© 2026 Diogo Santos (DS Productions), all rights reserved. This covers the code and the games' names, characters, pictures and logos: you can look, but not reuse them. See [LICENSE](LICENSE). The Baloo 2 font is under the [SIL Open Font License](assets/fonts/OFL.txt).
