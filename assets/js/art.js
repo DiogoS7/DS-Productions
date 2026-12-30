@@ -450,69 +450,77 @@ function emblem(g, x, y, icon, used) {
 }
 
 /* ---------- creatures ---------- */
-function crab(g, x, y, t, dir, squash) {
-  // the clockwork crab of Titan Clash; squash = 0..1 after a stomp
+function robot(g, x, y, t, dir, squash) {
+  // a Cogling, Gearjaw's wind-up helper in Titan Clash: a cog for a head and a key on its back; squash = 0..1 after a stomp
+  const step = Math.sin(t * 14),
+    bob = -Math.abs(Math.cos(t * 14)) * 2;
   g.save();
   g.translate(x, y);
   g.scale(dir * (1 + squash * 0.35), 1 - squash * 0.72);
   g.lineCap = "round";
-  for (const k of [-21, -9, 9, 21]) {
-    const st = Math.sin(t * 14 + k) * 4,
-      fx = k * 1.55 + st,
-      fy = -Math.max(0, Math.cos(t * 14 + k)) * 4;
+  for (const s of [-1, 1]) {
+    const lift = Math.max(0, s * step) * 5;
+    box(g, s * 9 - 8 + s * step * 4, -8 - lift, 18, 8, 3, "#a9581c", INK, 3);
+  }
+  g.save(); // the key turns while it walks
+  g.translate(-19, -17 + bob);
+  g.beginPath();
+  g.moveTo(8, 0);
+  g.lineTo(-4, 0);
+  paint(g, null, INK, 8);
+  paint(g, null, "#c3cde0", 3);
+  g.translate(-7, 0);
+  g.scale(1, Math.cos(t * 7));
+  for (const s of [-1, 1]) circ(g, 0, s * 7, 5.5, "#ffd23f", INK, 3);
+  g.restore();
+  g.beginPath();
+  g.moveTo(-11, -22 + bob);
+  g.lineTo(11, -22 + bob);
+  g.lineTo(15, -7 + bob);
+  g.lineTo(-15, -7 + bob);
+  g.closePath();
+  paint(g, grad(g, 0, -22, 0, -6, "#c4643a", "#7a3318"), INK, 3.5);
+  for (const s of [-1, 1]) {
+    // arms swing against the legs
+    const hx = s * 23 - step * 3,
+      hy = -11 + s * step * 3;
     for (const [w, c] of [
-      [8.5, INK],
-      [3.5, "#ff9a3d"],
+      [8, INK],
+      [3.5, "#8f8aa3"],
     ]) {
       g.beginPath();
-      g.moveTo(k, -14);
-      g.quadraticCurveTo(k * 1.6, -14, fx, fy - 2);
-      g.lineWidth = w;
-      g.strokeStyle = c;
-      g.stroke();
+      g.moveTo(s * 12, -18 + bob);
+      g.lineTo(hx, hy);
+      paint(g, null, c, w);
     }
+    circ(g, hx, hy, 6, grad(g, 0, hy - 6, 0, hy + 6, "#ffc368", "#d47a1f"), INK, 3);
   }
   g.save();
-  g.translate(-9, -42);
-  g.scale(Math.cos(t * 7), 1);
-  box(g, -3, -9, 6, 15, 2, "#d8dde8", INK, 3);
-  circ(g, -8, -15, 6.5, grad(g, 0, -22, 0, -8, "#ffffff", "#9fa9bd"), INK, 3);
-  circ(g, 8, -15, 6.5, grad(g, 0, -22, 0, -8, "#ffffff", "#9fa9bd"), INK, 3);
-  circ(g, -8, -15, 2, INK);
-  circ(g, 8, -15, 2, INK);
-  g.restore();
-  for (const s of [-1, 1]) {
-    const o = Math.sin(t * 6) * 0.18;
-    g.save();
-    g.translate(s * 40, -26 + Math.sin(t * 6 + s) * 2);
-    g.scale(s, 1);
-    g.rotate(-0.35);
-    g.beginPath();
-    g.arc(0, 0, 13, 0.35 + o, TAU - 0.55 - o);
-    g.lineTo(1, 0);
-    g.closePath();
-    paint(g, grad(g, 0, -13, 0, 13, "#ffb04f", "#d44f12"), INK, 3.5);
-    g.restore();
-  }
-  oval(g, 0, -22, 34, 21, grad(g, 0, -44, 0, 0, "#ffc368", "#f2832a", "#b8430d"), INK);
+  g.translate(1, -35 + bob);
   g.save();
+  g.rotate(t * 1.6);
   g.beginPath();
-  g.ellipse(0, -22, 32, 19, 0, 0, TAU);
-  g.clip();
-  g.fillStyle = "#7a2a06";
-  g.fillRect(-40, -17, 80, 3);
-  oval(g, -8, -36, 17, 5, "#ffffff70", null, 0, -0.12);
+  for (let i = 0; i < 8; i++)
+    for (const [a, r] of [
+      [-0.27, 16.5],
+      [-0.17, 21.5],
+      [0.17, 21.5],
+      [0.27, 16.5],
+    ])
+      g.lineTo(Math.cos((i / 8) * TAU + a) * r, Math.sin((i / 8) * TAU + a) * r);
+  g.closePath();
+  paint(g, "#e2902f", INK, 4);
   g.restore();
-  for (const k of [-20, 0, 20]) {
-    circ(g, k, -9, 2.6, "#7a2a06");
-    circ(g, k - 0.6, -9.7, 1, "#ffc368");
+  circ(g, 0, 0, 14, grad(g, 0, -14, 0, 14, "#ffc368", "#d9822a"), "#a9581c", 2.5);
+  for (const k of [-3, 8]) {
+    oval(g, k, -2, 4.4, 5.6, "#fff", INK, 2.5);
+    circ(g, k + 1.4, -1.2, 2.1, INK);
   }
-  for (const k of [7, 22]) {
-    box(g, k - 2.5, -42, 5, 9, 2, "#f2832a", INK, 2.5);
-    circ(g, k, -46, 8, "#fff", INK, 3);
-    circ(g, k + 2.4, -45.5, 3.5, INK);
-    circ(g, k + 1.4, -47, 1.2, "#fff");
-  }
+  g.beginPath();
+  g.moveTo(-3, 8);
+  g.lineTo(8, 8);
+  paint(g, null, INK, 3);
+  g.restore();
   g.restore();
 }
 

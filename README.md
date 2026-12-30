@@ -14,7 +14,7 @@ Run to the right and each project has its own world. Jump into a glowing block t
 
 | Game | What it is | Status |
 | --- | --- | --- |
-| **[Arena Stars](https://brawl-arena.pages.dev)** | Arena brawler for the phone, against bots or with friends | Released |
+| **[Arena Stars](https://arena-stars.pages.dev)** | Arena brawler for the phone, against bots or with friends | Released |
 | **Drakegaze** | MTG Commander life counter | Getting ready for release |
 | **Ten Years to Dawn** (working title) | 2D-HD action RPG for Windows, made in Unreal Engine | In development |
 

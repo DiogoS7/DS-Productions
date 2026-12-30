@@ -29,7 +29,7 @@ const GAMES = [
     ],
     made: "JavaScript, three.js, Blender",
     cover: "assets/img/shots/ba-cover.webp",
-    news: "Version 0.34.0: Brawl Arena is now called Arena Stars, with a new logo. Gearjaw and his robots have a new look, and so has Lumo, your guide.",
+    news: "Version 0.35.1: Arena Stars has a new address, arena-stars.pages.dev. The old one shows how to bring your progress along.",
     shots: [
       ["assets/img/shots/ba-crystal.webp", "Crystal Rush: hold the crystals to win"],
       ["assets/img/shots/ba-titan.webp", "Titan Clash: three players against Gearjaw, a giant robot"],
@@ -39,7 +39,7 @@ const GAMES = [
       ["assets/img/shots/ba-lobby.webp", "The lobby"],
     ],
     board: ["assets/img/shots/ba-cover.webp", "assets/img/shots/ba-cart.webp", "assets/img/shots/ba-ball.webp", "assets/img/shots/ba-titan.webp", "assets/img/shots/ba-safe.webp"],
-    link: { label: "Play Arena Stars", url: "https://brawl-arena.pages.dev" },
+    link: { label: "Play Arena Stars", url: "https://arena-stars.pages.dev" },
   },
   {
     id: "drakegaze",

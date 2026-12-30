@@ -343,7 +343,7 @@ function creatures(dt) {
       if (f.x < f.a) f.d = 1;
       if (f.x > f.b) f.d = -1;
     }
-    if (f.k !== "crab" && lit(f)) {
+    if (f.k !== "robot" && lit(f)) {
       if (!f.fade) burst(f.x, -50, 26, ["#3a4a80", "#8fa8dc", "#ffd98a"], { v: 120, g: -160, life: 1.1, size: 7 });
       f.fade += dt * 1.4;
       if (f.fade > 1) f.gone = 1;
@@ -355,7 +355,7 @@ function creatures(dt) {
       H.squash = -0.18;
       shake = 0.16;
       freeze = 0.045;
-      if (f.k === "crab") {
+      if (f.k === "robot") {
         f.dead = 0.01;
         Sound.play.stomp();
         burst(f.x, -36, 10, ["#ffffff", "#ffd23f"], { v: 260, life: 0.35, size: 6 });

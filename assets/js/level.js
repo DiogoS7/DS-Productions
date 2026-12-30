@@ -110,14 +110,14 @@ const TOTAL = COINS.length + solids.filter(s => s.gives).length;
 
 /* ---------- creatures. hw = half width and top = height of the part that hurts, measured from the drawings ---------- */
 const KIND = {
-  crab: { speed: 62, hw: 29, top: 42 }, // claws and key don't count
+  robot: { speed: 62, hw: 29, top: 42 }, // the key and the tips of the cog don't count
   walker: { speed: 44, hw: 38, top: 76, lean: 7 }, // lean: its body hangs forward
   thrower: { speed: 0, hw: 19, top: 74 },
   snuffer: { speed: 105, hw: 40, top: 80 }, // harmless: touching it is how you save a lamp, so its area is generous
 };
 const FOES = [
-  ["crab", 2980, 2860, 3330],
-  ["crab", 3240, 2860, 3330],
+  ["robot", 2980, 2860, 3330],
+  ["robot", 3240, 2860, 3330],
   ["walker", 5850, 5760, 6000],
   ["walker", 8030, 7930, 8130],
   ["thrower", 6420, 6420, 6420],

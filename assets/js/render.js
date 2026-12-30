@@ -284,9 +284,9 @@ function drawFoes() {
     if (f.gone || f.fade > 1 || !seen(f.x - 100, 200)) continue;
     c.globalAlpha = 1 - f.fade;
     const q = f.stun > 0 ? 0.8 + Math.sin(f.t * 30) * 0.05 : 1;
-    if (f.k === "crab") {
-      oval(c, f.x, 1, 42, 6, "#0a0f2a50");
-      crab(c, f.x, 0, f.t, -f.d, f.dead ? Math.min(1, f.dead / 0.09) : 0);
+    if (f.k === "robot") {
+      oval(c, f.x, 1, 34, 6, "#0a0f2a50");
+      robot(c, f.x, 0, f.t, f.d, f.dead ? Math.min(1, f.dead / 0.09) : 0);
     } else {
       oval(c, f.x, 1, f.hw, 5, "#0a0f2a60");
       c.save();
