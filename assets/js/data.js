@@ -72,7 +72,6 @@ const GAMES = [
       "assets/img/shots/dg-roll.webp",
       "assets/img/shots/dg-counters.webp",
     ],
-    link: { label: "See the code", url: "https://github.com/DiogoS7/drakegaze-source" },
   },
   {
     id: "ten-years-to-dawn",

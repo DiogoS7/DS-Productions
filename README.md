@@ -18,7 +18,7 @@ Run to the right and each project has its own world. Jump into a glowing block t
 | **Drakegaze** | MTG Commander life counter | Getting ready for release |
 | **Ten Years to Dawn** (working title) | 2D-HD action RPG for Windows, made in Unreal Engine | In development |
 
-This repo is only the portfolio. Drakegaze's code is in [drakegaze-source](https://github.com/DiogoS7/drakegaze-source); the other two games are in private repos.
+This repo is only the portfolio. Each game has its own repo.
 
 ## Screenshots
 
