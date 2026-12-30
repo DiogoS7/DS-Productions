@@ -14,7 +14,7 @@ Run to the right and each project has its own world. Jump into a glowing block t
 
 | Game | What it is | Status |
 | --- | --- | --- |
-| **[Brawl Arena](https://brawl-arena.pages.dev)** | Arena brawler for the phone, against bots or with friends | Released |
+| **[Arena Stars](https://brawl-arena.pages.dev)** | Arena brawler for the phone, against bots or with friends | Released |
 | **Drakegaze** | MTG Commander life counter | Getting ready for release |
 | **Ten Years to Dawn** (working title) | 2D-HD action RPG for Windows, made in Unreal Engine | In development |
 
@@ -22,7 +22,7 @@ This repo is only the portfolio. Each game has its own repo.
 
 ## Screenshots
 
-| Brawl Arena | Drakegaze |
+| Arena Stars | Drakegaze |
 | --- | --- |
 | ![The arena, with fans in the stands](docs/screenshots/brawl-arena.png) | ![The dragon's lair](docs/screenshots/drakegaze.png) |
 
