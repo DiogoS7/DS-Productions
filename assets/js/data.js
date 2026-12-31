@@ -29,7 +29,7 @@ const GAMES = [
     ],
     made: "JavaScript, three.js, Blender",
     cover: "assets/img/shots/ba-cover.webp",
-    news: "Version 0.37.0: four new maps for the weekend events, two for Titan Clash and two for Robot Rampage.",
+    news: "Version 0.38.0: seven new maps. Three for Duo Last Standing, and two each for the weekend events Titan Clash and Robot Rampage.",
     shots: [
       ["assets/img/shots/ba-crystal.webp", "Crystal Rush: hold the crystals to win"],
       ["assets/img/shots/ba-titan.webp", "Titan Clash: three players against Gearjaw, a giant robot"],
