@@ -23,13 +23,13 @@ const GAMES = [
     text: "Pick a hero, charge your super and win short matches against bots or with friends. It runs in the browser, in landscape, and installs to the Home Screen.",
     facts: [
       "15 heroes, each with their own attack, super and gadget",
-      "14 modes on 66 maps",
+      "14 modes on 70 maps",
       "Solo against bots, or online with friends",
       "No real-money purchases",
     ],
     made: "JavaScript, three.js, Blender",
     cover: "assets/img/shots/ba-cover.webp",
-    news: "Version 0.36.0: upgrade your heroes right on their own page, and defend a floating star in Robot Rampage.",
+    news: "Version 0.37.0: four new maps for the weekend events, two for Titan Clash and two for Robot Rampage.",
     shots: [
       ["assets/img/shots/ba-crystal.webp", "Crystal Rush: hold the crystals to win"],
       ["assets/img/shots/ba-titan.webp", "Titan Clash: three players against Gearjaw, a giant robot"],
