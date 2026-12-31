@@ -90,7 +90,7 @@ const GAMES = [
     ],
     made: "Unreal Engine 5, Blender",
     cover: "assets/img/shots/td-spin.webp",
-    news: "29 December 2026: the Snuffer and the Thrower have their real look in the game. One drains your lamps, the other swells up before it throws.",
+    news: "31 December 2026: fights are harder now. The Walker can leap at you and swipe twice, but every attack gives a warning you can read.",
     shots: [
       ["assets/img/shots/td-spin.webp", "In the game: the sword gem turns three slashes into one spin"],
       ["assets/img/shots/td-arrows.webp", "In the game: the bow gem sends an arrow at each creature"],
