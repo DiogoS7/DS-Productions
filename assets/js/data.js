@@ -82,7 +82,7 @@ const GAMES = [
     text: "Long nights are swallowing whole regions. Caio, 16, is chosen to bring back the dawn. It will take ten years, and he is afraid. Fight in the lamplight, where night creatures can be hurt, and don't let them put it out.",
     facts: [
       "Pixel-art characters in a small 3D world",
-      "Playable now: a sword, a bow, a gem for each, and three kinds of enemy",
+      "Playable now: the first three rooms of the mine, a sword, a bow, a gem for each, and three kinds of enemy",
       "Light is a weapon: creatures take full damage only near a lit lamp",
       "Rest lamps heal you and save the game, and no creature can put them out",
       "Snuffers put your other lamps out, so you choose between the fight and the light",
@@ -90,10 +90,12 @@ const GAMES = [
     ],
     made: "Unreal Engine 5, Blender",
     cover: "assets/img/shots/td-spin.webp",
-    news: "31 December 2026: fights are harder now. The Walker can leap at you and swipe twice, but every attack gives a warning you can read.",
+    news: "31 December 2026: the first three rooms of the mine can be played, from the lift to the sword gem. Creatures now find their way around barrels to reach you.",
     shots: [
       ["assets/img/shots/td-spin.webp", "In the game: the sword gem turns three slashes into one spin"],
       ["assets/img/shots/td-arrows.webp", "In the game: the bow gem sends an arrow at each creature"],
+      ["assets/img/shots/td-mine-gap.webp", "In the game: the rail track in the mine, with a Thrower across the gap"],
+      ["assets/img/shots/td-mine-barrels.webp", "In the game: the barrel store, where a Walker waits at the edge of the light"],
       ["assets/img/shots/td-slash.webp", "In the game: in the lamplight, every hit does full damage"],
       ["assets/img/shots/td-rest.webp", "In the game: Caio beside a rest lamp, where he heals and the game is saved"],
       ["assets/img/shots/td-light.webp", "In the game: Caio lights a lamp and the dark moves back"],
