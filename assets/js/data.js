@@ -90,7 +90,7 @@ const GAMES = [
     ],
     made: "Unreal Engine 5, Blender",
     cover: "assets/img/shots/td-spin.webp",
-    news: "31 December 2026: the first three rooms of the mine can be played, from the lift to the sword gem. Creatures now find their way around barrels to reach you.",
+    news: "2 January 2027: fairer fights. The sword hits what it touches, Caio has new sword and bow moves, and after losing you start again in the same room.",
     shots: [
       ["assets/img/shots/td-spin.webp", "In the game: the sword gem turns three slashes into one spin"],
       ["assets/img/shots/td-arrows.webp", "In the game: the bow gem sends an arrow at each creature"],
@@ -100,7 +100,7 @@ const GAMES = [
       ["assets/img/shots/td-rest.webp", "In the game: Caio beside a rest lamp, where he heals and the game is saved"],
       ["assets/img/shots/td-light.webp", "In the game: Caio lights a lamp and the dark moves back"],
       ["assets/img/shots/td-night.webp", "In the game: with every lamp out, hits do only half the damage"],
-      ["assets/img/shots/td-shot.webp", "In the game: an arrow across the room"],
+      ["assets/img/shots/td-shot.webp", "In the game: an arrow on its way to a Walker"],
       ["assets/img/shots/td-lamps.webp", "In the game: the test room, with three lamps lit and one creature waiting"],
       ["assets/img/shots/td-menu.webp", "In the game: the menu where gems change how weapons work"],
       ["assets/img/shots/td-creatures.webp", "In the game: a Snuffer, left, and a Thrower, right, close in on Caio"],
